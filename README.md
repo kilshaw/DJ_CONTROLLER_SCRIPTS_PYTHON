@@ -1,5 +1,6 @@
 
 Collection of DJ MIDI Controller Mappers
+Simon Kilshaw 2026
 1)UNIX STANDALONE APPS
 2)A collection of Python-based MIDI utilities that map VTT and Silvercrest SDJ 100 A1 DJ controllers to custom MIDI CC outputs. Each script can be run as a standalone macOS app, converting controller inputs into relative or absolute MIDI messages for use with DJ software, virtual mixers, or other MIDI-enabled applications.
 
@@ -120,3 +121,6 @@ PyInstaller
 License
 
 MIT License — free and open-source.
+
+
+Simon Kilshaw 2026
